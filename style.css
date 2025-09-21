@@ -1,0 +1,200 @@
+/* General Styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+body.dark-mode {
+  background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+  color: #fff;
+}
+
+.weather-app {
+  width: 100%;
+  max-width: 1200px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow-y: auto;
+  max-height: 90vh;
+  animation: fadeIn 1s ease-in-out;
+  position: relative;
+}
+
+body.dark-mode .weather-app {
+  background: #333;
+  color: #fff;
+}
+
+.weather-app:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.logo img {
+  display: block;
+  margin: 0 auto;
+  width: 100px;
+  animation: logoSlideIn 1s ease-in-out;
+}
+
+@keyframes logoSlideIn {
+  0% { opacity: 0; transform: translateX(-100px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.input-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: calc(100% - 100px);
+  max-width: 400px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+body.dark-mode input[type="text"],
+body.dark-mode input[type="number"] {
+  background: #555;
+  color: #fff;
+  border-color: #888;
+}
+
+input[type="text"]:hover,
+input[type="number"]:hover {
+  border-color: #3498db;
+  box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+}
+
+body.dark-mode input[type="text"]:hover,
+body.dark-mode input[type="number"]:hover {
+  border-color: #66aaff;
+  box-shadow: 0 0 8px rgba(102, 170, 255, 0.5);
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  animation: buttonBounce 1s infinite;
+}
+
+body.dark-mode button {
+  background-color: #666;
+}
+
+@keyframes buttonBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+button:hover {
+  background-color: #2980b9;
+  transform: scale(1.1);
+}
+
+body.dark-mode button:hover {
+  background-color: #888;
+}
+
+.weather-details,
+.weather-tips,
+.local-time,
+.fun-fact,
+.aqi-section,
+.weekly-weather-section {
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  animation: contentFadeIn 1s ease-in-out;
+}
+
+body.dark-mode .weather-details,
+body.dark-mode .weather-tips,
+body.dark-mode .local-time,
+body.dark-mode .fun-fact,
+body.dark-mode .aqi-section,
+body.dark-mode .weekly-weather-section {
+  background-color: #444;
+  border-color: #888;
+}
+
+@keyframes contentFadeIn {
+  0% { opacity: 0; transform: scale(0.95); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.weather-details:hover,
+.weather-tips:hover,
+.local-time:hover,
+.fun-fact:hover,
+.aqi-section:hover,
+.weekly-weather-section:hover {
+  background-color: #eaf6ff;
+  box-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+}
+
+body.dark-mode .weather-details:hover,
+body.dark-mode .weather-tips:hover,
+body.dark-mode .local-time:hover,
+body.dark-mode .fun-fact:hover,
+body.dark-mode .aqi-section:hover,
+body.dark-mode .weekly-weather-section:hover {
+  background-color: #555;
+}
+
+/* Weekly Weather Section */
+.weekly-weather-section {
+  margin-top: 20px;
+}
+
+.weekly-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.weekly-input-container input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border-color 0.3s ease, box-shadow 0.[_{{{CITATION{{{_1{](https://github.com/hamo225/weatherapiapp/tree/d44ec67d4f65975e14a06e3afa1608b159449c63/index.php)[_{{{CITATION{{{_2{](https://github.com/didwiz/weather-app/tree/1cdefdec0c43e823c12afce29017137cf9cc74d3/resources%2Fviews%2Fwelcome.blade.php)

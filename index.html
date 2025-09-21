@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="weather-app">
+    <!-- Logo Section -->
+    <div class="logo">
+      <img src="https://s3u.tmimgcdn.com/u1905003/7279e4c149ac72754ecaf97dab91166c.jpg" alt="Weather App Logo" />
+    </div>
+
+    <!-- Input Section -->
+    <div class="input-section">
+      <div class="input-container">
+        <input type="text" id="city" placeholder="Enter city name" />
+        <button onclick="fetchWeather()">Get Weather</button>
+      </div>
+    </div>
+
+    <!-- Weather Details -->
+    <div class="weather-details" id="weather-details"></div>
+
+    <!-- Weather Tips -->
+    <div class="weather-tips" id="weather-tips"></div>
+
+    <!-- Local Time -->
+    <div class="local-time" id="local-time"></div>
+
+    <!-- Fun Fact Section -->
+    <div class="fun-fact" id="fun-fact"></div>
+
+    <!-- Theme Toggle Button -->
+    <div class="theme-toggle">
+      <button id="toggle-theme" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    </div>
+
+    <!-- AQI Section -->
+    <div class="aqi-section">
+      <h3>Air Quality Index (AQI)</h3>
+      <input type="number" id="aqi-value" placeholder="Enter AQI value" />
+      <button onclick="displayAQI()">Show AQI</button>
+      <div id="aqi-details"></div>
+    </div>
+
+    <!-- Weekly Weather Section -->
+    <div class="weekly-weather-section">
+      <h3>Weekly Weather Summary</h3>
+      <div class="weekly-input-container">
+        <input type="text" id="monday" placeholder="Monday's Weather" />
+        <input type="text" id="tuesday" placeholder="Tuesday's Weather" />
+        <input type="text" id="wednesday" placeholder="Wednesday's Weather" />
+        <input type="text" id="thursday" placeholder="Thursday's Weather" />
+        <input type="text" id="friday" placeholder="Friday's Weather" />
+        <input type="text" id="saturday" placeholder="Saturday's Weather" />
+        <input type="text" id="sunday" placeholder="Sunday's Weather" />
+        <button onclick="displayWeeklySummary()">Show Weekly Summary</button>
+      </div>
+      <div id="weekly-summary"></div>
+    </div>
+    <!-- Activity Suggestion Section -->
+    <div class="activity-suggestion-section">
+      <h3>Activity Suggestions</h3>
+      <div id="activity-suggestions"></div>
+    </div>
+
+    <!-- Watermark -->
+    <div class="watermark"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
